@@ -1,0 +1,45 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Environment variables
+.env
+
+# NLTK data (downloaded at runtime)
+nltk_data/
+
+# Byte-compiled / optimized
+*.pyo
+*.pyd
+
+# Distribution / packaging
+*.manifest
+*.spec
+
+# Logs
+*.log
